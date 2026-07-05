@@ -1,0 +1,22 @@
+#highlightPopup {
+    position: absolute;
+    z-index: 999999;
+    background: #222;
+    padding: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,.3);
+}
+
+#highlightPopup button{
+    background:#2196F3;
+    color:white;
+    border:none;
+    padding:8px 14px;
+    border-radius:6px;
+    cursor:pointer;
+    font-size:14px;
+}
+
+#highlightPopup button:hover{
+    background:#0b7dda;
+}
